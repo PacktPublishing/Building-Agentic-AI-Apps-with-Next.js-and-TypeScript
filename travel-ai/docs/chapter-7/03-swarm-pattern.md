@@ -82,7 +82,7 @@ Use your search tools to find options.`;
 
 export async function createResearchAgent() {
     const model = new ChatAnthropic({
-        model: "claude-sonnet-4-20250514",
+        model: "claude-sonnet-4-6",
         temperature: 0.4,
     });
 
@@ -131,7 +131,7 @@ Hand off scenarios:
 
 export async function createBookingAgent() {
     const model = new ChatAnthropic({
-        model: "claude-sonnet-4-20250514",
+        model: "claude-sonnet-4-6",
         temperature: 0.2, // Lower for precision
     });
 
@@ -199,7 +199,7 @@ Hand off scenarios:
 
 export async function createPlanningAgent() {
     const model = new ChatAnthropic({
-        model: "claude-sonnet-4-20250514",
+        model: "claude-sonnet-4-6",
         temperature: 0.5, // Balanced for creativity
     });
 

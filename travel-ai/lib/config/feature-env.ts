@@ -25,7 +25,7 @@ export function validateFeature(feature: Feature, env: FeatureEnvironment = proc
   const fail = () => { throw new FeatureConfigError(feature); };
   const production = env.NODE_ENV === 'production';
   if (feature === 'chat') {
-    const model = value(env, 'MODEL_NAME') || 'claude-sonnet-4-5-20250929';
+    const model = value(env, 'MODEL_NAME') || 'claude-sonnet-4-6';
     if (!value(env, 'ANTHROPIC_API_KEY') ||
       !/^claude-(?:(?:sonnet|opus|haiku)-\d+(?:-\d+)?|\d+(?:-\d+)?-(?:sonnet|opus|haiku))(-\d{8})?$/.test(model) ||
       !value(env, 'AMADEUS_BEARER_TOKEN') || !trustedUrl(value(env, 'AMADEUS_URL'), '/api/mcp', production)) fail();

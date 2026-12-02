@@ -52,7 +52,7 @@ You have access to the search_flights tool.`;
 
 export async function createFlightAgent() {
     const model = new ChatAnthropic({
-        model: "claude-sonnet-4-20250514",
+        model: "claude-sonnet-4-6",
         temperature: 0.3,
     });
 
@@ -157,7 +157,7 @@ Respond with JSON:
 }`;
 
 async function supervisorNode(state: SupervisorStateType) {
-    const model = new ChatAnthropic({ model: "claude-sonnet-4-20250514" });
+    const model = new ChatAnthropic({ model: "claude-sonnet-4-6" });
     
     const response = await model.invoke([
         new SystemMessage(SUPERVISOR_PROMPT),
@@ -228,7 +228,7 @@ async function synthesizeNode(state: SupervisorStateType) {
         .map(([agent, output]) => `## ${agent}:\n${output}`)
         .join("\n\n");
 
-    const model = new ChatAnthropic({ model: "claude-sonnet-4-20250514" });
+    const model = new ChatAnthropic({ model: "claude-sonnet-4-6" });
     
     const response = await model.invoke([
         new SystemMessage(SYNTHESIS_PROMPT),

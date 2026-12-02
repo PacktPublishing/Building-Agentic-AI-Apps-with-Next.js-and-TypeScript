@@ -54,7 +54,7 @@ export class QueryRewriter {
 
   constructor(config: { minLengthToRewrite?: number } = {}) {
     this.llm = new ChatAnthropic({
-      modelName: 'claude-3-haiku-20240307',
+      modelName: 'claude-haiku-4-5-20251001',
       temperature: 0.3,  // Slight creativity for expansion
     });
     this.minLengthToRewrite = config.minLengthToRewrite ?? 20;
@@ -258,7 +258,7 @@ export class HyDEGenerator {
 
   constructor(embeddingsService: IEmbeddingsService) {
     this.llm = new ChatAnthropic({
-      modelName: 'claude-3-haiku-20240307',
+      modelName: 'claude-haiku-4-5-20251001',
       temperature: 0.7,  // Creative for document generation
     });
     this.embeddingsService = embeddingsService;

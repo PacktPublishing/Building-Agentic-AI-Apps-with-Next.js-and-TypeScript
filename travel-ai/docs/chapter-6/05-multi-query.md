@@ -84,7 +84,7 @@ export class MultiQueryRetriever {
     config: MultiQueryConfig = {}
   ) {
     this.llm = new ChatAnthropic({
-      modelName: config.model || 'claude-3-haiku-20240307',
+      modelName: config.model || 'claude-haiku-4-5-20251001',
       temperature: 0.5, // Some creativity for variations
     });
     this.searchService = searchService;
@@ -296,7 +296,7 @@ This document ranks higher than one appearing in only one list.
 ```typescript
 interface MultiQueryConfig {
   /** Model for query generation */
-  model?: string;           // Default: 'claude-3-haiku-20240307'
+  model?: string;           // Default: 'claude-haiku-4-5-20251001'
 
   /** Number of query variations to generate */
   numVariations?: number;   // Default: 3

@@ -362,7 +362,7 @@ export class RAGEvaluator {
     this.shouldEvaluateGeneration = config.evaluateGeneration ?? false;
 
     this.llmJudge = new ChatAnthropic({
-      modelName: config.judgeModel || 'claude-3-haiku-20240307',
+      modelName: config.judgeModel || 'claude-haiku-4-5-20251001',
       temperature: 0,
     });
   }

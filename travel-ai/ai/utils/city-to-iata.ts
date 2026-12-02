@@ -28,7 +28,7 @@ export async function convertCityToIATA(cityInput: string): Promise<CityToIATARe
     try {
         // Initialize LLM
         const model = new ChatAnthropic({
-            model: config.model_name || "claude-sonnet-4-5",
+            model: config.model_name || "claude-sonnet-4-6",
             anthropicApiKey: config.anthropic_api_key,
             temperature: 0 // Deterministic for consistency
         });

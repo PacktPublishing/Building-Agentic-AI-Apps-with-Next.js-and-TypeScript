@@ -70,7 +70,7 @@ export class MultiQueryRetriever {
     multiQueryConfig: MultiQueryConfig = {}
   ) {
     this.llm = new ChatAnthropic({
-      modelName: multiQueryConfig.model || 'claude-3-haiku-20240307',
+      modelName: multiQueryConfig.model || 'claude-haiku-4-5-20251001',
       temperature: 0.5, // Some creativity for variations
       anthropicApiKey: config.anthropic_api_key,
     });

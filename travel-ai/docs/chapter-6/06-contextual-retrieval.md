@@ -151,7 +151,7 @@ export class ContextualChunker {
 
   constructor(config: ContextualChunkerConfig = {}) {
     this.llm = new ChatAnthropic({
-      modelName: config.model || 'claude-3-haiku-20240307',
+      modelName: config.model || 'claude-haiku-4-5-20251001',
       temperature: 0,
     });
     this.useCache = config.useCache ?? true;
@@ -436,7 +436,7 @@ Chunk (with context): "This 7-day premium trip to Barcelona...
 ```typescript
 interface ContextualChunkerConfig {
   /** Model for context generation */
-  model?: string;           // Default: 'claude-3-haiku-20240307'
+  model?: string;           // Default: 'claude-haiku-4-5-20251001'
 
   /** Whether to use cache */
   useCache?: boolean;       // Default: true

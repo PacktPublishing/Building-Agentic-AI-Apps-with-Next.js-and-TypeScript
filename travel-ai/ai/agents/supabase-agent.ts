@@ -21,7 +21,7 @@ class SupabaseAgent {
     private constructor() {
         this.model = new ChatAnthropic({
             apiKey: config.anthropic_api_key,
-            model: config.model_name || "claude-sonnet-4-5",
+            model: config.model_name || "claude-sonnet-4-6",
             streaming: false,
             temperature: 0,
             tags: ["supabase-agent", "database"],

@@ -126,7 +126,7 @@ export class SelfQueryParser {
 
   constructor() {
     this.llm = new ChatAnthropic({
-      modelName: 'claude-3-haiku-20240307',  // Fast & cheap for parsing
+      modelName: 'claude-haiku-4-5-20251001',  // Fast & cheap for parsing
       temperature: 0,  // Deterministic output
     });
   }
@@ -303,11 +303,11 @@ toVectorSearchFilter(filters: ExtractedFilters): VectorSearchFilter {
 
 ### 1. Use a Fast Model
 
-Self-Query adds latency. Use a fast model like `claude-3-haiku`:
+Self-Query adds latency. Use a fast model like `claude-haiku-4-5`:
 
 ```typescript
 this.llm = new ChatAnthropic({
-  modelName: 'claude-3-haiku-20240307',
+  modelName: 'claude-haiku-4-5-20251001',
   temperature: 0,
 });
 ```

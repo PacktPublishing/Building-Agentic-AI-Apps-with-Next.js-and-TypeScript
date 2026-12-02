@@ -19,7 +19,7 @@ import type {
  * LLM Reranker configuration
  */
 interface LLMRerankerConfig {
-  /** Model to use (default: claude-3-haiku for speed/cost) */
+  /** Model to use (default: claude-haiku-4-5 for speed/cost) */
   model?: string;
   /** Maximum documents to process in one batch */
   batchSize?: number;
@@ -59,7 +59,7 @@ export class LLMReranker implements IRerankerService {
 
   constructor(llmConfig: LLMRerankerConfig = {}) {
     this.llm = new ChatAnthropic({
-      modelName: llmConfig.model || 'claude-3-haiku-20240307',
+      modelName: llmConfig.model || 'claude-haiku-4-5-20251001',
       temperature: 0,
       anthropicApiKey: config.anthropic_api_key,
     });

@@ -45,7 +45,7 @@ export interface SelfQueryResult {
  * Configuration for the self-query parser
  */
 interface SelfQueryParserConfig {
-  /** Model to use (default: claude-3-haiku for speed) */
+  /** Model to use (default: claude-haiku-4-5 for speed) */
   model?: string;
   /** Temperature (default: 0 for deterministic parsing) */
   temperature?: number;
@@ -67,7 +67,7 @@ export class SelfQueryParser {
 
   constructor(parserConfig: SelfQueryParserConfig = {}) {
     this.llm = new ChatAnthropic({
-      modelName: parserConfig.model || 'claude-3-haiku-20240307',
+      modelName: parserConfig.model || 'claude-haiku-4-5-20251001',
       temperature: parserConfig.temperature ?? 0,
       anthropicApiKey: config.anthropic_api_key,
     });

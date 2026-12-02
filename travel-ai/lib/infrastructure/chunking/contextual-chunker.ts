@@ -85,7 +85,7 @@ export class ContextualChunker {
 
   constructor(chunkerConfig: ContextualChunkerConfig = {}) {
     this.llm = new ChatAnthropic({
-      modelName: chunkerConfig.model || 'claude-3-haiku-20240307',
+      modelName: chunkerConfig.model || 'claude-haiku-4-5-20251001',
       temperature: 0,
       anthropicApiKey: config.anthropic_api_key,
     });
